@@ -11,7 +11,8 @@ https://www.patreon.com/ApusGameEngine
     * [[Engine Units]]
     * [[UI System]]
 
-Philosophy
+## Philosophy
+
 I'm a fan of KISS and "least power" principles, so you may find my code quite different from what's usually can be found in Delphi projects. Here are some of rules I'm trying to follow:
 
 Don't make dependencies from things which aren't really needed (for given needs). No useless unit dependencies. No useless libs.
