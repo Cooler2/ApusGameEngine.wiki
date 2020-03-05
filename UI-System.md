@@ -37,6 +37,7 @@ UI elements are organized as a tree or forest: there are 1 or more root elements
 
 * **order** - controls z-order of elements and their overlapping. Important for the root elements, usually the topmost root element receives user input.
 
+![](https://docs.google.com/drawings/d/sNhby1ct8vO3hSaizR7zs9Q/image?parent=e/2PACX-1vSUNy24VN7VEVLr_Rl1y9E-qfwv-kt0tkwKMq48EfOo8Y8YqK8J8JjPtdgEHL-_XQtyNMB8D3URYjSE&rev=240&h=430&w=532&ac=1)
 
 * **enabled** - if the element is not enabled - it doesn’t react on the user input and usually displayed as grayed out. Child elements inherit this.
 
