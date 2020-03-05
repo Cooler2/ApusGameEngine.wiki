@@ -92,6 +92,6 @@
 
 * **SpritePacker** - sprite atlas builder
 
-* **steamAPI** - wrapper for the Steam API.
+* **SteamAPI** - wrapper for the Steam API.
 
 * **EAGLViewU** - iOS specific glue unit.
