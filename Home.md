@@ -4,6 +4,18 @@ Please keep in mind that I wrote this code for myself, so while there are many s
 
 https://www.patreon.com/ApusGameEngine
 
+Title sponsor of development:
+
+**Jim McKeeth**
+
+This release was possible because of support of my patrons:
+
+* Rad72
+* Евгений Румянцев
+* Алексей Воронин
+
+and others...
+
 ## Content
 * [[Base Library]]
     * [[Library Units]]
@@ -15,10 +27,16 @@ https://www.patreon.com/ApusGameEngine
 
 I'm a fan of KISS and "least power" principles, so you may find my code quite different from what's usually can be found in Delphi projects. Here are some of rules I'm trying to follow:
 
-Don't make dependencies from things which aren't really needed (for given needs). No useless unit dependencies. No useless libs.
-Don't even bond to Delphi compiler - the code shouldn't be wasted if I need to switch to another compiler/platform.
-Keep internal dependency as low as possible. Use soft links to make it more modular.
-Don't use classes when they're not needed or not obviously beneficial.
-Create simple and convenient APIs.
-Don't use explicit memory operations without obvious necessity. Use automatic types wherever possible (for example, dynamic arrays instead of heap allocation).
-Make it easy for debugging.
+* Don't make dependencies from things which aren't really needed (for given needs). No useless unit dependencies. No useless libs.
+
+* Don't even bond to Delphi compiler - the code shouldn't be wasted if I need to switch to another compiler/platform.
+
+* Keep internal dependency as low as possible. Use soft links to make it more modular.
+
+* Don't use classes when they're not needed or not obviously beneficial.
+
+* Create simple and convenient APIs.
+
+* Don't use explicit memory operations without obvious necessity. Use automatic types wherever possible (for example, dynamic arrays instead of heap allocation).
+
+* Make it easy for debugging.
