@@ -17,7 +17,7 @@ Project settings for Delphi:
 
 
 
-## Demos / Tests
+### Demos / Tests
 There are some demo programs:
 
 * **SimpleDemo** - a simple program using GameApp framework unit. Use the right mouse buttons to emit particles.
