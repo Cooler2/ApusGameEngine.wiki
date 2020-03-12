@@ -6,7 +6,7 @@ https://www.patreon.com/ApusGameEngine
 
 Title sponsor of development:
 
-**Jim McKeeth**
+[![Embarcadero](http://apus-software.com/engine/embarcadero.png)](https://www.embarcadero.com/products/delphi)
 
 This release was possible because of support of my patrons:
 
@@ -22,6 +22,7 @@ and others...
 * [[Game Engine]]
     * [[Engine Units]]
     * [[UI System]]
+* [[Other resources]]
 
 ## Philosophy
 
