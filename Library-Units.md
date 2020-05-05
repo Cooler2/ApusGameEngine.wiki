@@ -41,7 +41,8 @@
 * **RSA** - implementation for RSA cipher algorithm.
 
 * **Crypto** - simple encryption implementations (not secure!).
-Graphics
+
+### Graphics
 
 * **GFXFormats** - import/export of different image formats: TGA, PNG, JPEG, DDS, PVR. Implementation depends on platform, may require external libraries (lodePNG).
 Colors - operations on ARGB colors: adjustments, transformation, blending etc.
